@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --background: #fbf8fd;
+  --foreground: #20122b;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #120a19;
+  --foreground: #f9f2fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(206, 85, 190, 0.2), transparent 34rem),
+    linear-gradient(180deg, var(--background), #ffffff 38%, var(--background));
+  color: var(--foreground);
+}
+
+.dark body {
+  background:
+    radial-gradient(circle at top left, rgba(154, 30, 141, 0.36), transparent 34rem),
+    linear-gradient(180deg, #120a19, #1d1028 55%, #120a19);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+@layer components {
+  .glass-panel {
+    @apply border border-white/70 bg-white/78 shadow-glass backdrop-blur-2xl dark:border-white/10 dark:bg-white/8;
+  }
+
+  .touch-target {
+    @apply min-h-12 rounded-lg px-4 py-3;
+  }
+}

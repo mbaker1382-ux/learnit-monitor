@@ -1,0 +1,16 @@
+{
+  "name": "Learnit Monitor",
+  "short_name": "Monitor",
+  "description": "National Learnit tablet reporting and monitoring.",
+  "start_url": "/dashboard/admin",
+  "display": "standalone",
+  "background_color": "#fbf8fd",
+  "theme_color": "#9A1E8D",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

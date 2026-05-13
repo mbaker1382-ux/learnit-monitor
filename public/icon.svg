@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Learnit Monitor">
+  <rect width="256" height="256" rx="48" fill="#9A1E8D"/>
+  <path d="M65 62h126a16 16 0 0 1 16 16v100a16 16 0 0 1-16 16H65a16 16 0 0 1-16-16V78a16 16 0 0 1 16-16Z" fill="#fff"/>
+  <path d="M83 95h90v18H83V95Zm0 34h52v18H83v-18Zm0 34h74v18H83v-18Z" fill="#CE55BE"/>
+  <circle cx="181" cy="156" r="19" fill="#22C8A8"/>
+</svg>
